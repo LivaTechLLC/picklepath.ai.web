@@ -35,7 +35,7 @@
   <div class="container">
     <span class="section-label">Legal</span>
     <h1>Privacy <span class="gradient-text">Policy</span></h1>
-    <p class="legal-meta">Effective October 27, 2026 · Last updated October 27, 2026</p>
+    <p class="legal-meta">Effective October 27, 2026 · Last updated November 30, 2026</p>
   </div>
 </header>
 
@@ -74,6 +74,10 @@
     <li>Connection requests and the messages you include with them, reports you submit about other users’ content, and users you block</li>
     <li>Your actions on mindset cards (viewed, completed, rated, or dismissed)</li>
   </ul>
+  <h3 id="coach-memory">Coach memory</h3>
+  <p>If you agree to AI features, PicklePath.ai may create <strong>Coach memory</strong> facts so the app can remember pickleball training context. Coach memory stores training facts only, such as goals, weak shots, strengths, schedule, training partners, equipment, session reactions, and preferences. It does not store family, work, location, or other non-training details.</p>
+  <p>Sources for Coach memory are messages you send in chat, notes marked for AI, and session feedback you write. A nightly AI job processed by <strong>Anthropic</strong> reviews new source content and returns short training facts for us to store. We use Coach memory to run the app and personalize training, not for ads, tracking, or selling data.</p>
+  <p>Coach memory may include injury or pain limits only if you have also given health-data consent, and those health facts are never shared with coaches. For users aged 13 to 17, Coach memory does not store quotes, and coaches do not see teen memory facts.</p>
   <h3>Purchases</h3>
   <p>Subscriptions are sold through the Apple App Store. Apple handles payment; we never receive your card or bank details. We use RevenueCat to manage subscription status: we give RevenueCat your PicklePath account ID, and we receive your subscription events (product, purchase, renewal, trial, and expiry dates). We store your current plan and its expiry date.</p>
   <h3>Product analytics</h3>
@@ -111,21 +115,21 @@
         <td>Age</td>
         <td>Age group, birth year</td>
         <td>Age check, age-appropriate content</td>
-        <td>Hosting providers</td>
+        <td>Hosting providers; Anthropic for Coach memory processing with AI consent</td>
         <td>No</td>
       </tr>
       <tr>
         <td>Sensitive: health</td>
-        <td>Physical limitations and limitation notes</td>
-        <td>Filtering unsuitable drills only</td>
-        <td>Hosting providers only</td>
+        <td>Physical limitations, limitation notes, and Coach memory injury or pain limits stored only with health-data consent</td>
+        <td>Filtering unsuitable drills and adjusting training intensity only</td>
+        <td>Hosting providers; Anthropic for Coach memory processing only with AI and health-data consent</td>
         <td>No</td>
       </tr>
       <tr>
         <td>User content</td>
-        <td>Videos, photos, audio, notes, goals, assessments, ratings, chat messages, connection requests</td>
-        <td>Service delivery, coaching, AI features (with consent), moderation</td>
-        <td>Connected users, service providers, AI providers (with consent)</td>
+        <td>Videos, photos, audio, notes, goals, assessments, ratings, chat messages, Coach memory training facts, connection requests</td>
+        <td>Service delivery, coaching, AI features (with consent), personalization, moderation</td>
+        <td>Connected users, service providers, AI providers (with consent); coaches never receive Coach memory health facts, quotes, or teen memory facts</td>
         <td>No</td>
       </tr>
       <tr>
@@ -172,23 +176,24 @@
     <li>Prevent abuse, fix errors, and keep the service reliable</li>
     <li>Meet legal obligations</li>
   </ul>
-  <p>We do not sell your personal information. We do not use it for targeted advertising or share it for cross-context behavioral advertising. We use your activity to personalize your training (for example, your skill level and training priorities), but we do not use profiling to make decisions that have legal or similarly significant effects on you.</p>
+  <p>We do not sell your personal information. We do not use it for targeted advertising or share it for cross-context behavioral advertising. We use your activity and Coach memory to personalize your training (for example, your skill level and training priorities), but we do not use profiling to make decisions that have legal or similarly significant effects on you.</p>
 
   <h2 id="ai">4. AI features</h2>
-  <p>Some features use AI: chat with Coach PATH or Assistant Coach Pickle, coach tools (session prep, feedback drafts, insights, and progress reports), AI-drafted coach bios, goal suggestions, smart session build and the quick quiz, conversation starters, chat titles, and tagging notes and goals by skill focus.</p>
-  <p><strong>Consent.</strong> The app asks for your consent before you first send a chat message. One consent covers every AI feature. Without it, chat is not available, and every other feature still works without AI.</p>
+  <p>Some features use AI: chat with Coach PATH or Assistant Coach Pickle, Coach memory, coach tools (session prep, feedback drafts, insights, and progress reports), AI-drafted coach bios, goal suggestions, smart session build and the quick quiz, conversation starters, chat titles, and tagging notes and goals by skill focus.</p>
+  <p><strong>Consent.</strong> The app asks for your consent before you first send a chat message. One consent covers every AI feature. Without it, chat is not available, Coach memory is not created, and every other feature still works without AI.</p>
   <p><strong>What we send.</strong> When you use an AI feature with consent, we send the text you write, plus relevant context: your role, skill level, training history, ratings, goals, training priorities, and notes your coach wrote about you that are marked “Shared with AI”. If you are a coach and you select a player or use coach tools, that player’s training history, ratings, goals, and your notes about them marked “Shared with AI” are included. We do not send names or email addresses to AI providers; names that you type in a message or note are sent as written. New coach notes are marked “Shared with AI” by default; a coach can change any note to private.</p>
-  <p><strong>What we never send.</strong> Physical limitations, limitation notes, birth year, age group, videos, photos, phone number, and payment information.</p>
-  <p><strong>Who receives it.</strong> <strong>Anthropic PBC</strong> (Claude) generates AI results. To tag coach notes by skill focus, we may also send the note text to <strong>OpenRouter</strong> or <strong>Cloudflare Workers AI</strong>. These providers process the data to return a result to us.</p>
+  <p><strong>Coach memory processing.</strong> Once per night, with AI consent, Anthropic may process new chat messages, notes marked for AI, and session feedback, plus your current Coach memory facts, age group, and health-data consent status. Anthropic returns short training facts; server-side checks reject anything outside the allowed training categories, force teen quotes to be blank, and drop health facts unless health-data consent is active.</p>
+  <p><strong>What we never send.</strong> Physical limitations, limitation notes, birth year, videos, photos, phone number, and payment information.</p>
+  <p><strong>Who receives it.</strong> <strong>Anthropic PBC</strong> (Claude) generates AI results and processes Coach memory batches. To tag coach notes by skill focus, we may also send the note text to <strong>OpenRouter</strong> or <strong>Cloudflare Workers AI</strong>. These providers process the data to return a result to us.</p>
   <p><strong>Training AI models.</strong> We do not collect, use, or sell personal information to train large language models. Anthropic’s commercial terms do not allow it to train its models on the data we send.</p>
-  <p><strong>Withdrawing consent.</strong> You can withdraw your consent at any time in <strong>Settings → Privacy → AI features</strong>, or by emailing <a href="mailto:support@picklepath.ai?subject=Withdraw%20AI%20consent">support@picklepath.ai</a> from the address on your account. From then on, chat is off and other features work without AI. Data already sent to an AI provider cannot be recalled.</p>
+  <p><strong>Withdrawing consent.</strong> You can withdraw your consent at any time in <strong>Settings → Privacy → AI features</strong>, or by emailing <a href="mailto:support@picklepath.ai?subject=Withdraw%20AI%20consent">support@picklepath.ai</a> from the address on your account. From then on, chat is off, Coach memory facts are deleted immediately, and other features work without AI. Data already sent to an AI provider cannot be recalled.</p>
   <p>AI results can be wrong. They are not medical advice.</p>
 
   <h2 id="visibility">5. What other users can see</h2>
   <ul>
     <li><strong>Search.</strong> Any signed-in user can find you by name, or by your exact email address, and see your name, photo, and city and state if you added them. Accounts of users aged 13 to 17 do not appear in search for people they are not connected to. They can send you a connection request with a message. Your email address is never shown. You can block anyone from their profile.</li>
     <li><strong>Coach profiles.</strong> A coach’s name, photo, bio, specialties, and location appear in coach search unless the coach sets the profile to hidden. A coach’s intro video is shown only to the coach and to players with an accepted, active connection to that coach.</li>
-    <li><strong>Connected coaches and players.</strong> A coach you connect with can see your training history, ratings, goals, and the notes and videos you share in that relationship. Coaches choose, note by note, whether you can see a note they write about you and whether it is shared with AI features.</li>
+    <li><strong>Connected coaches and players.</strong> A coach you connect with can see your training history, ratings, goals, and the notes and videos you share in that relationship. A connected coach may see Coach memory training facts for an adult player, shown as short training summaries only. Coaches never see Coach memory quotes, health facts, chat wording, or teen memory facts. Coaches choose, note by note, whether you can see a note they write about you and whether it is shared with AI features.</li>
     <li><strong>Reports.</strong> We do not tell a user who reported them.</li>
   </ul>
 
@@ -222,7 +227,8 @@
     <li>Edit your profile in the app</li>
     <li>Change or clear physical limitations in Settings → Privacy → Physical Limitations</li>
     <li>Turn product analytics off in Settings → Privacy → Analytics</li>
-    <li>Agree or decline AI features when the app asks; withdraw later by emailing support</li>
+    <li>Agree or decline AI features when the app asks; withdraw later in Settings → Privacy → AI features or by emailing support</li>
+    <li>Review, edit, or delete Coach memory facts in Settings → Privacy → What Coach knows about you, or ask us to delete them</li>
     <li>Turn notifications off in iOS Settings</li>
     <li>Report content, block a user, or end a coach or player connection</li>
     <li>Disconnect Google in Settings, or stop using Sign in with Apple in iOS Settings</li>
@@ -231,7 +237,7 @@
 
   <h2 id="deletion">8. Account deletion</h2>
   <p>You can delete your account in the app under <strong>Settings → Delete Account</strong>, or by emailing <a href="mailto:support@picklepath.ai?subject=Delete%20my%20PicklePath.ai%20account">support@picklepath.ai</a> from the address on the account.</p>
-  <p>When you delete your account, we remove your name, email address, and sign-in identifiers, sign you out on every device, ask Apple to revoke Sign in with Apple for PicklePath.ai, and delete the data tied to your account: videos and photos, sessions, assessments, goals, chat history, notes, connections, analytics and engagement records, physical limitations, AI consent records, and push tokens.</p>
+  <p>When you delete your account, we remove your name, email address, and sign-in identifiers, sign you out on every device, ask Apple to revoke Sign in with Apple for PicklePath.ai, and delete the data tied to your account: videos and photos, sessions, assessments, goals, chat history, Coach memory facts, notes, connections, analytics and engagement records, physical limitations, AI consent records, and push tokens.</p>
   <p>We keep only what we need for safety and the law: reports about content (so moderation decisions stand), aggregated statistics that do not identify you, and records that prevent duplicate subscription processing. Deleted data can remain in our encrypted backups until those backups expire; it is removed from backups within 6 months.</p>
   <p>Deleting your account does not cancel an Apple subscription. Cancel it in your Apple ID settings. Deleting PicklePath.ai does not delete your Apple or Google account.</p>
 
@@ -239,6 +245,7 @@
   <ul>
     <li><strong>Account, profile, and training data:</strong> while your account is active, until you delete it or ask us to.</li>
     <li><strong>Physical limitations:</strong> until you clear them or delete your account.</li>
+    <li><strong>Coach memory facts:</strong> until you delete them, ask us to delete them, withdraw AI consent, delete your account, or have no account activity for 12 months.</li>
     <li><strong>Server logs and rate-limit counters:</strong> Server logs (account and request identifiers, error details) are kept for up to 90 days on systems we control, then deleted. Rate-limit counters expire on a rolling basis.</li>
     <li><strong>Crash and error reports:</strong> under Sentry’s standard retention period.</li>
     <li><strong>Encrypted backups:</strong> Encrypted backups are kept on Cloudflare R2 and on storage we control, and are fully replaced within 6 months.</li>
@@ -250,7 +257,7 @@
 
   <h2 id="children">11. Children and teens</h2>
   <p>PicklePath.ai is not for children under 13, and we do not knowingly collect personal information from them. The app asks your age when you sign up and deletes the account right away if you are under 13. If you believe a child under 13 has an account, email <a href="mailto:support@picklepath.ai">support@picklepath.ai</a> and we will delete it.</p>
-  <p>Users aged 13 to 17 need a parent or guardian’s permission. We do not sell their data or use it for targeted advertising.</p>
+  <p>Users aged 13 to 17 need a parent or guardian’s permission. We do not sell their data or use it for targeted advertising. For teen users, Coach memory does not store quotes, and coaches do not see teen memory facts.</p>
 
   <h2 id="rights">12. Your privacy rights</h2>
   <p>Depending on where you live, you may have the right to know what personal information we hold about you, get a copy, correct it, delete it, and opt out of its sale, of targeted advertising, and of certain profiling. We do not sell personal information or use it for targeted advertising, and we use sensitive information (such as physical limitations) only to provide the service you asked for.</p>
