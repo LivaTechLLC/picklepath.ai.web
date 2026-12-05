@@ -1,6 +1,6 @@
 # PicklePath.ai
 
-> PicklePath is a pickleball training app for iPhone. A player takes a short self-assessment, sees their PicklePath level, and gets practice sessions built around the areas that need the most work. Coach PATH, an AI coach, helps between sessions, and a human coach can be connected in the app. Tagline: Path to Pickleball Mastery.
+> PicklePath is a pickleball training app for iPhone. A player takes a short self-assessment, sees their PicklePath level, and gets practice sessions built around the areas that need the most work. Coach PATH, an AI coach, helps between sessions, and a human coach can be connected in the app.
 
 PicklePath is made by LiVaTech Ventures LLC in North Carolina. It was started by Livia Vass, a pickleball player who wanted a training partner that knew her game. It is free to download. It is iPhone only: there is no Android app and no iPad version.
 
@@ -11,7 +11,7 @@ PicklePath is made by LiVaTech Ventures LLC in North Carolina. It was started by
 
 ## What the app does
 
-- Short self-assessment (about five minutes) that places a player in one of seven PicklePath levels: Novice, Beginner, Advanced Beginner, Intermediate, Advanced Intermediate, Advanced, Expert.
+- Short self-assessment (about five minutes) that places a player at a PicklePath level from 1.0 to 5.5.
 - Assessment Hub: Skills (four skill areas) and Shot Mastery.
 - Train: pick a focus, a session length of 30, 60, 90 or 120 minutes, and solo or 2 to 4 players; the app builds a session.
 - Library: warmups, drills, games, stretching, technique videos and mindset content; save favorites and add items to a session.
@@ -28,7 +28,7 @@ PicklePath is made by LiVaTech Ventures LLC in North Carolina. It was started by
 ## Pricing, in plain words
 
 - Free to download. Free: sign-up, the first Skills Assessment, browsing the full library, five video unlocks, and one full training session.
-- PicklePath Pro: auto-renewing monthly or annual subscription for players. Unlimited sessions, more video, Shot Mastery, reassessment and progress history, mindset content. Currently available in the United States only.
+- PicklePath Pro: auto-renewing monthly or annual subscription for players. Unlimited sessions, more video, Shot Mastery, reassessment and progress history, mindset content. Subscriptions are currently available in the US.
 - PicklePath Coach: auto-renewing monthly or annual subscription for coaches who build sessions for players.
 - Prices are shown in the app before subscribing.
 

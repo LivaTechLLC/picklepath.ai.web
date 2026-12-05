@@ -1,6 +1,6 @@
 # picklepath.ai.web
 
-Marketing site for PicklePath.ai — a pickleball training app for iPhone. Path to Pickleball Mastery.
+Marketing site for PicklePath.ai — a pickleball training app for iPhone.
 
 **Live site (custom domain):** https://picklepath.ai  
 **GitHub Pages (until DNS is pointed):** https://livatechllc.github.io/picklepath.ai.web/
