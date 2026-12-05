@@ -1,6 +1,6 @@
 # picklepath.ai.web
 
-Marketing site for PicklePath.ai — AI-powered pickleball training.
+Marketing site for PicklePath.ai — a pickleball training app for iPhone.
 
 **Live site (custom domain):** https://picklepath.ai  
 **GitHub Pages (until DNS is pointed):** https://livatechllc.github.io/picklepath.ai.web/
@@ -42,3 +42,14 @@ python3 -m http.server 8080
 # http://localhost:8080/terms/
 # http://localhost:8080/support/
 ```
+
+## Search and AI discovery files
+
+| File | Purpose |
+|---|---|
+| `robots.txt` | Allows search engines and AI assistants (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended) and points to the sitemap. |
+| `sitemap.xml` | Lists the site pages. Add new pages here. |
+| `llms.txt` | Plain-text summary of the product for AI assistants. Keep it in step with the homepage and with what the App Store build does. |
+| `assets/og-image.png` | 1200x630 share image used by the Open Graph and Twitter tags. |
+
+The homepage `<head>` has the Smart App Banner, Open Graph and Twitter tags, and one JSON-LD block (Organization, WebSite, MobileApplication, FAQPage). The FAQPage entries must match the visible FAQ section word for word. App Store links carry `ct=website`.
